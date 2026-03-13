@@ -1,0 +1,8 @@
+agent_lens.db
+.env
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.next/
+test_agent_lens.db
